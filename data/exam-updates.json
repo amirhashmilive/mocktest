@@ -1,38 +1,8 @@
 {
-  "lastUpdated": "2026-11-16T14:37:01.546Z",
-  "totalActive": 17,
+  "lastUpdated": "2026-11-23T17:13:44.161Z",
+  "totalActive": 15,
   "disclaimer": "This information is sourced directly from official examination portals for reference. Dates are automatically verified with real-time future enforcement. Always cross-check with official portal links provided.",
   "exams": [
-    {
-      "id": "ugc-net-dec-2026",
-      "category": "ugc-net",
-      "name": "UGC NET Dec 2026",
-      "icon": "🎓",
-      "applicationStart": "2026-09-15",
-      "applicationEnd": "2026-10-15",
-      "examDate": "2026-11-20",
-      "resultDate": "2026-12-20",
-      "status": "upcoming",
-      "source": "https://ugcnet.nta.nic.in/",
-      "description": "National Eligibility Test for Assistant Professor & JRF in 83 Subjects",
-      "lastVerified": "2026-11-16"
-    },
-    {
-      "id": "phd-jan-2027",
-      "category": "norcet",
-      "name": "AIIMS Ph.D. Jan 2027",
-      "icon": "🔬",
-      "type": "Doctorate",
-      "stage": "Entrance",
-      "applicationStart": "2026-10-10",
-      "applicationEnd": "2026-11-05",
-      "examDate": "2026-11-21",
-      "resultDate": "2026-11-27",
-      "status": "upcoming",
-      "source": "https://www.aiimsexams.ac.in/",
-      "description": "Doctor of Philosophy Entrance Examination across Medical & Allied Research Disciplines",
-      "lastVerified": "2026-11-16"
-    },
     {
       "id": "fellowship-jan-2027",
       "category": "norcet",
@@ -47,7 +17,7 @@
       "status": "upcoming",
       "source": "https://www.aiimsexams.ac.in/",
       "description": "AIIMS Post-Doctoral Fellowship Programme Entrance Examination",
-      "lastVerified": "2026-11-16"
+      "lastVerified": "2026-11-23"
     },
     {
       "id": "clat-2027",
@@ -61,7 +31,7 @@
       "status": "upcoming",
       "source": "https://consortiumofnlus.ac.in/",
       "description": "Common Law Admission Test for National Law Universities",
-      "lastVerified": "2026-11-16"
+      "lastVerified": "2026-11-23"
     },
     {
       "id": "rrb-ntpc-2026",
@@ -75,7 +45,7 @@
       "status": "upcoming",
       "source": "https://rrb.gov.in/",
       "description": "Railway Recruitment Board Non-Technical Popular Categories (CBT 1 & 2)",
-      "lastVerified": "2026-11-16"
+      "lastVerified": "2026-11-23"
     },
     {
       "id": "jee-main-2027",
@@ -89,7 +59,7 @@
       "status": "upcoming",
       "source": "https://jeemain.nta.nic.in/",
       "description": "Joint Entrance Examination for Engineering (NITs, IIITs, CFTIs)",
-      "lastVerified": "2026-11-16"
+      "lastVerified": "2026-11-23"
     },
     {
       "id": "gate-2027",
@@ -103,7 +73,7 @@
       "status": "upcoming",
       "source": "https://gate.iitg.ac.in/",
       "description": "Graduate Aptitude Test in Engineering (IITs & PSU Recruitment)",
-      "lastVerified": "2026-11-16"
+      "lastVerified": "2026-11-23"
     },
     {
       "id": "ssc-cgl-2027",
@@ -117,7 +87,7 @@
       "status": "upcoming",
       "source": "https://ssc.gov.in/",
       "description": "Staff Selection Commission Combined Graduate Level Tier-I Exam",
-      "lastVerified": "2026-11-16"
+      "lastVerified": "2026-11-23"
     },
     {
       "id": "neet-ug-2027",
@@ -131,7 +101,7 @@
       "status": "upcoming",
       "source": "https://neet.nta.nic.in/",
       "description": "National Eligibility cum Entrance Test for MBBS & BDS Admissions",
-      "lastVerified": "2026-11-16"
+      "lastVerified": "2026-11-23"
     },
     {
       "id": "upsc-2027",
@@ -145,7 +115,7 @@
       "status": "upcoming",
       "source": "https://www.upsc.gov.in/",
       "description": "Union Public Service Commission Civil Services Preliminary Examination",
-      "lastVerified": "2026-11-16"
+      "lastVerified": "2026-11-23"
     },
     {
       "id": "bsc-nursing-pb-2027",
@@ -161,7 +131,7 @@
       "status": "upcoming",
       "source": "https://www.aiimsexams.ac.in/",
       "description": "Bachelor of Science in Nursing (Post-Basic) Entrance Examination",
-      "lastVerified": "2026-11-16"
+      "lastVerified": "2026-11-23"
     },
     {
       "id": "rega-2-0-2027",
@@ -177,7 +147,7 @@
       "status": "upcoming",
       "source": "https://www.aiimsexams.ac.in/",
       "description": "Recruitment Examination for General Administrative & Hospital Staff (REGA-2.0)",
-      "lastVerified": "2026-11-16"
+      "lastVerified": "2026-11-23"
     },
     {
       "id": "scientist-b-icmr-2027",
@@ -193,7 +163,7 @@
       "status": "upcoming",
       "source": "https://www.aiimsexams.ac.in/",
       "description": "Medical & Non-Medical Scientist-B Research Cadre Entrance Examination",
-      "lastVerified": "2026-11-16"
+      "lastVerified": "2026-11-23"
     },
     {
       "id": "msc-courses-2027",
@@ -209,7 +179,7 @@
       "status": "upcoming",
       "source": "https://www.aiimsexams.ac.in/",
       "description": "Postgraduate M.Sc. Medical Sciences & Biotechnology Entrance Examination",
-      "lastVerified": "2026-11-16"
+      "lastVerified": "2026-11-23"
     },
     {
       "id": "msc-nursing-2027",
@@ -225,7 +195,7 @@
       "status": "upcoming",
       "source": "https://www.aiimsexams.ac.in/",
       "description": "Master of Science in Nursing Entrance Examination for AIIMS Campuses",
-      "lastVerified": "2026-11-16"
+      "lastVerified": "2026-11-23"
     },
     {
       "id": "bsc-hons-nursing-2027",
@@ -241,7 +211,7 @@
       "status": "upcoming",
       "source": "https://www.aiimsexams.ac.in/",
       "description": "B.Sc. (Hons.) Nursing Undergraduate Entrance Test across All AIIMS",
-      "lastVerified": "2026-11-16"
+      "lastVerified": "2026-11-23"
     },
     {
       "id": "bsc-allied-health-2027",
@@ -257,7 +227,7 @@
       "status": "upcoming",
       "source": "https://www.aiimsexams.ac.in/",
       "description": "B.Sc. Paramedical & Allied Health Sciences Courses Entrance Examination",
-      "lastVerified": "2026-11-16"
+      "lastVerified": "2026-11-23"
     }
   ]
 }
