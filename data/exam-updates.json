@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-07T18:17:44.396Z",
+  "lastUpdated": "2026-12-15T00:19:46.497Z",
   "totalActive": 13,
   "disclaimer": "This information is sourced directly from official examination portals for reference. Dates are automatically verified with real-time future enforcement. Always cross-check with official portal links provided.",
   "exams": [
@@ -15,7 +15,7 @@
       "status": "upcoming",
       "source": "https://rrb.gov.in/",
       "description": "Railway Recruitment Board Non-Technical Popular Categories (CBT 1 & 2)",
-      "lastVerified": "2026-12-07"
+      "lastVerified": "2026-12-15"
     },
     {
       "id": "jee-main-2027",
@@ -29,7 +29,7 @@
       "status": "upcoming",
       "source": "https://jeemain.nta.nic.in/",
       "description": "Joint Entrance Examination for Engineering (NITs, IIITs, CFTIs)",
-      "lastVerified": "2026-12-07"
+      "lastVerified": "2026-12-15"
     },
     {
       "id": "gate-2027",
@@ -43,7 +43,7 @@
       "status": "upcoming",
       "source": "https://gate.iitg.ac.in/",
       "description": "Graduate Aptitude Test in Engineering (IITs & PSU Recruitment)",
-      "lastVerified": "2026-12-07"
+      "lastVerified": "2026-12-15"
     },
     {
       "id": "ssc-cgl-2027",
@@ -57,7 +57,7 @@
       "status": "upcoming",
       "source": "https://ssc.gov.in/",
       "description": "Staff Selection Commission Combined Graduate Level Tier-I Exam",
-      "lastVerified": "2026-12-07"
+      "lastVerified": "2026-12-15"
     },
     {
       "id": "neet-ug-2027",
@@ -71,7 +71,7 @@
       "status": "upcoming",
       "source": "https://neet.nta.nic.in/",
       "description": "National Eligibility cum Entrance Test for MBBS & BDS Admissions",
-      "lastVerified": "2026-12-07"
+      "lastVerified": "2026-12-15"
     },
     {
       "id": "upsc-2027",
@@ -85,7 +85,7 @@
       "status": "upcoming",
       "source": "https://www.upsc.gov.in/",
       "description": "Union Public Service Commission Civil Services Preliminary Examination",
-      "lastVerified": "2026-12-07"
+      "lastVerified": "2026-12-15"
     },
     {
       "id": "bsc-nursing-pb-2027",
@@ -101,7 +101,7 @@
       "status": "upcoming",
       "source": "https://www.aiimsexams.ac.in/",
       "description": "Bachelor of Science in Nursing (Post-Basic) Entrance Examination",
-      "lastVerified": "2026-12-07"
+      "lastVerified": "2026-12-15"
     },
     {
       "id": "rega-2-0-2027",
@@ -117,7 +117,7 @@
       "status": "upcoming",
       "source": "https://www.aiimsexams.ac.in/",
       "description": "Recruitment Examination for General Administrative & Hospital Staff (REGA-2.0)",
-      "lastVerified": "2026-12-07"
+      "lastVerified": "2026-12-15"
     },
     {
       "id": "scientist-b-icmr-2027",
@@ -133,7 +133,7 @@
       "status": "upcoming",
       "source": "https://www.aiimsexams.ac.in/",
       "description": "Medical & Non-Medical Scientist-B Research Cadre Entrance Examination",
-      "lastVerified": "2026-12-07"
+      "lastVerified": "2026-12-15"
     },
     {
       "id": "msc-courses-2027",
@@ -149,7 +149,7 @@
       "status": "upcoming",
       "source": "https://www.aiimsexams.ac.in/",
       "description": "Postgraduate M.Sc. Medical Sciences & Biotechnology Entrance Examination",
-      "lastVerified": "2026-12-07"
+      "lastVerified": "2026-12-15"
     },
     {
       "id": "msc-nursing-2027",
@@ -165,7 +165,7 @@
       "status": "upcoming",
       "source": "https://www.aiimsexams.ac.in/",
       "description": "Master of Science in Nursing Entrance Examination for AIIMS Campuses",
-      "lastVerified": "2026-12-07"
+      "lastVerified": "2026-12-15"
     },
     {
       "id": "bsc-hons-nursing-2027",
@@ -181,7 +181,7 @@
       "status": "upcoming",
       "source": "https://www.aiimsexams.ac.in/",
       "description": "B.Sc. (Hons.) Nursing Undergraduate Entrance Test across All AIIMS",
-      "lastVerified": "2026-12-07"
+      "lastVerified": "2026-12-15"
     },
     {
       "id": "bsc-allied-health-2027",
@@ -197,7 +197,7 @@
       "status": "upcoming",
       "source": "https://www.aiimsexams.ac.in/",
       "description": "B.Sc. Paramedical & Allied Health Sciences Courses Entrance Examination",
-      "lastVerified": "2026-12-07"
+      "lastVerified": "2026-12-15"
     }
   ]
 }
